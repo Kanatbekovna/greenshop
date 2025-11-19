@@ -1,0 +1,149 @@
+.auth {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+	&__container {
+		position: relative;
+		background: #fff;
+		padding: 40px 30px;
+		box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+		width: 100%;
+		max-width: 400px;
+		text-align: center;
+	}
+
+	&__close {
+		position: absolute;
+		top: 15px;
+		right: 15px;
+		background: none;
+		border: none;
+		font-size: 20px;
+		cursor: pointer;
+		color: #666;
+		transition: 0.2s;
+
+		&:hover {
+			color: #000;
+			transform: scale(1.1);
+		}
+	}
+
+	&__title {
+		font-size: 22px;
+		margin-bottom: 10px;
+
+		span {
+			cursor: pointer;
+			color: #333;
+
+			&.active {
+				color: #45a358; 
+				font-weight: 600;
+			}
+		}
+	}
+
+	&__subtitle {
+		color: #555;
+		font-size: 14px;
+		margin-bottom: 20px;
+	}
+
+	&__form {
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+		margin-bottom: 20px;
+	}
+
+	&__input {
+		padding: 12px 15px;
+		border: 1px solid #ccc;
+		border-radius: 6px;
+		font-size: 15px;
+		transition: 0.2s;
+
+		&:focus {
+			outline: none;
+			border-color: #45a358;
+			box-shadow: 0 0 0 2px rgba(69, 163, 88, 0.2);
+		}
+	}
+
+	&__forgot {
+		font-size: 13px;
+		color: #45a358;
+		text-align: right;
+		display: block;
+		margin-top: -8px;
+		margin-bottom: 10px;
+		cursor: pointer;
+
+		&:hover {
+			text-decoration: underline;
+		}
+	}
+
+	&__btn {
+		padding: 12px;
+		border: none;
+		border-radius: 8px;
+		font-size: 15px;
+		cursor: pointer;
+		transition: all 0.2s ease;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
+
+		&--main {
+			background: #45a358;
+			color: #fff;
+			font-weight: bold;
+
+			&:hover {
+				background: darken(#45a358, 7%);
+			}
+		}
+
+		&--social {
+			background: #f8f8f8;
+			color: #333;
+			width: 100%;
+
+			&:hover {
+				background: #eee;
+			}
+
+			&.fb {
+				color: #3b5998;
+			}
+		}
+	}
+
+	&__divider {
+		display: flex;
+		align-items: center;
+		text-align: center;
+		color: #999;
+		font-size: 13px;
+		margin: 15px 0;
+
+		&::before,
+		&::after {
+			content: "";
+			flex: 1;
+			border-bottom: 1px solid #ddd;
+		}
+
+		&::before {
+			margin-right: 10px;
+		}
+		&::after {
+			margin-left: 10px;
+		}
+	}
+}

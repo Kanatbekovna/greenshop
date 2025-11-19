@@ -1,0 +1,104 @@
+.basket {
+	width: 60%;
+	border-radius: 10px;
+	overflow: hidden;
+	background: #fff;
+	font-family: sans-serif;
+&__product{
+p{
+font-weight: 500;
+font-size: 16px;
+line-height: 26px;
+color: #3D3D3D;
+}
+}
+	&__header,
+	&__row {
+		display: flex;
+		align-items: center;
+
+		padding: 12px 16px;
+		background: #fbfbfb;
+		.price {
+			font-weight: 500;
+			font-size: 16px;
+			line-height: 16px;
+			letter-spacing: 0%;
+			color: #727272;
+		}
+	}
+
+	&__header {
+		background: #f9fafb;
+		font-weight: 600;
+		border-bottom: 1px solid #e5e7eb;
+
+		> div {
+			flex: 1;
+			&:first-child {
+				flex: 2;
+			}
+		}
+	}
+
+	&__row {
+		border-bottom: 1px solid #eee;
+
+		&:last-child {
+			border-bottom: none;
+		}
+
+		> div {
+			flex: 1;
+			&:first-child {
+				flex: 2;
+				display: flex;
+				align-items: center;
+				gap: 10px;
+			}
+
+			img {
+				width: 50px;
+				height: 50px;
+				border-radius: 6px;
+				object-fit: cover;
+			}
+		}
+	}
+
+	.basket__quantity {
+		display: flex;
+		gap: 5px;
+
+		button {
+			width: 28px;
+			height: 28px;
+			border-radius: 50%;
+			border: none;
+			background: #5eaf6e;
+			color: #fff;
+			font-weight: bold;
+			cursor: pointer;
+			transition: 0.2s;
+
+			&:hover {
+				background: #5eaf6e;
+			}
+		}
+	}
+	button {
+		width: 24px;
+		height: 24px;
+		opacity: 1;
+		background: none;
+		font-size: 20px;
+		color: rgba(0, 0, 0, 0.372);
+	}
+	button:hover {
+		color: green;
+	}
+	.basket__total {
+		font-weight: 600;
+		color: green;
+	}
+}

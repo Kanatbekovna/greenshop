@@ -1,0 +1,46 @@
+#admin {
+	margin: 90px auto;
+	.admin {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-direction: column;
+		gap: 20px;
+		input {
+			width: 350px;
+			height: 40px;
+			top: 418px;
+			border-radius: 3px;
+			border: 2px solid #47a358;
+			padding-left: 10px;
+		}
+        select{
+            	width: 350px;
+			height: 40px;
+			top: 418px;
+			border-radius: 3px;
+			border: 2px solid #47a358;
+			padding-left: 10px;
+            font-size: 12px;
+            text-transform: uppercase;
+            color: rgba(0, 0, 0, 0.574);
+        }
+
+		button {
+			width: 140px;
+			height: 40px;
+			background: #47a358;
+			border-radius: 10px;
+			font-weight: 700;
+			font-size: 16px;
+			line-height: 20px;
+			letter-spacing: 0%;
+			text-transform: uppercase;
+			color: white;
+		}
+        button:hover{
+            background: #1d5527;
+            transition: 0.3s;
+        }
+	}
+}
